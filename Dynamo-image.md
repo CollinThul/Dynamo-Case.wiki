@@ -1,1 +1,1 @@
-![](http://dynamo.vc/img/dynamo-fulllogo.png)
+![Dynamo Logo](http://dynamo.vc/img/dynamo-fulllogo.png)

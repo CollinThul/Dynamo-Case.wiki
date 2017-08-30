@@ -1,1 +1,1 @@
-![Collin Pic](https://www.linkedin.com/in/collin-thul-5a7832112/edit/topcard/)
+![Collin Pic](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAl4AAAAJGJiYThlNTljLWY5YTMtNDkyMS05MTg5LTgxNTZlNzlmNDkwZg.jpg)

@@ -1,1 +1,0 @@
-![](Gridwise1.JPG)
